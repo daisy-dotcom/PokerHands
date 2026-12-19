@@ -1,7 +1,8 @@
 bin/
-.settings
-.vscode
-gradle
+.settings/
+.vscode/
+gradle/
+.gitattributes
 
 # Ignore Gradle project-specific cache directory
 .gradle
